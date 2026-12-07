@@ -18,6 +18,7 @@ def build_line() -> str:
 
 def write_entry(text: str) -> None:
     """Write the line to the output directory the harness collects from."""
+    # The harness collects entry.txt from the output directory it names.
     for target in [os.environ.get("MAKEFUN_OUTPUT_DIR"), "/output"]:
         if not target:
             continue
